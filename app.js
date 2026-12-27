@@ -83,20 +83,13 @@ function hero(){
         </div>
         <div class="meta"><span>${icon('pin')} Toulouse, France</span><em></em>${social()}</div>
       </div>
-      <div class="aero">
-        <img src="assets/drone-tractif.webp" class="drone" width="1448" height="1086" fetchpriority="high" alt="${t('Illustration d’un drone doté d’une seule hélice à l’avant. Les lignes bleues représentent l’écoulement de l’air.','Illustration of a drone with a single front-mounted propeller. Blue lines show the airflow.')}">
-        <svg class="leaders" viewBox="0 0 1000 750" fill="none" aria-hidden="true">
-          <g stroke="currentColor" stroke-width="1.25">
-            <path d="M376 257 V152 L306 82 H168"/>
-            <path d="M249 501 H303 L449 647 H611"/>
-          </g>
-          <g fill="#2056fa" stroke="white" stroke-width="3">
-            <circle cx="376" cy="257" r="8"/><circle cx="249" cy="501" r="8"/>
-          </g>
-        </svg>
-        <button data-open="flow" class="callout flow">${icon('plus')}${t('Étude CFD','CFD study')}</button>
-        <button data-open="drone" class="callout drive">${icon('plus')}Propulsion</button>
-      </div>
+   <img src="assets/photo.jpg" alt="Meliani Bouhadjela"
+  style="width:min(38%,400px);
+         aspect-ratio:4/5;
+         object-fit:cover;
+         border-radius:24px;
+         margin:auto;
+         box-shadow:0 15px 40px rgba(0,0,0,0.12);">
     </div>
   </section>`;
 }
